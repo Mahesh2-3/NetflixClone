@@ -14,11 +14,17 @@
         margin: 0;
         padding: 0;
         color: white;
+        box-sizing: border-box;
+    max-width: 100%;
+    }
+    html{
+        overflow-x: hidden;
     }
 
     body {
         background-color: #0a0a0a;
     }
+
 
     /* For Webkit Browsers (Chrome, Safari) */
     ::-webkit-scrollbar {
@@ -33,6 +39,8 @@
     /* For Edge/IE */
     body {
         -ms-overflow-style: none;
+        width: 100vw;
+        overflow-x: hidden ;
     }
 
     .box {
@@ -95,6 +103,7 @@
         text-decoration: underline;
     }
 
+
     @media (max-width:640px) {
         .movie {
             height: 200px;
@@ -103,7 +112,7 @@
     }
 </style>
 
-<body style="overflow-y: scroll; scrollbar-width:none;">
+<body style="overflow-y: scroll; overflow-x: hidden; scrollbar-width:none;" class="relative h-[100vh]">
     <div class="main h-[80vh] border-b-4  relative bg-transparent text-white"
         style="background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/bfc0fc46-24f6-4d70-85b3-7799315c01dd/web/IN-en-20240923-TRIFECTA-perspective_74e21c19-980e-45ef-bd6c-78c1a6ce9381_large.jpg);">
         <div class="cursor-pointer  w-full h-full inset-0 bg-black/65 z-[1]">
@@ -323,6 +332,11 @@
             </div>
         </div>
     </div>
+    <footer class="bg-[green] text-white text-center p-4  w-[100vw] bottom-0">
+        <p class="text-lg">
+          This website is a fan-made project and is not affiliated with, endorsed, or sponsored by Twitter Inc. or any other official entity.
+        </p>
+      </footer>
 </body>
 
 </html>
